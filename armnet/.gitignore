@@ -1,0 +1,6 @@
+raw/
+release/
+*.safetensors
+*.npz
+*.mp4
+*.jsonl
