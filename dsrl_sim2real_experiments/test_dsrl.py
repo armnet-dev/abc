@@ -1,4 +1,4 @@
-"""Run inside the armnet environment with the released weights."""
+"""Run from dsrl_sim2real_experiments/ with the released weights."""
 
 import os
 import tempfile

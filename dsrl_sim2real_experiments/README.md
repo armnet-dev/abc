@@ -20,7 +20,7 @@ ABC training dependencies are not required.
 
 ```bash
 git clone https://github.com/armnet-dev/abc.git
-cd abc/armnet
+cd abc/dsrl_sim2real_experiments
 uv venv --python 3.12
 source .venv/bin/activate
 uv pip install --torch-backend=cu129 -r requirements.txt
